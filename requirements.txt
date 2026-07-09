@@ -1,0 +1,10 @@
+PyQt6
+PyQt6-Frameless-Window
+darkdetect
+colorthief
+scipy
+Pillow
+PyQt6-Fluent-Widgets[full]
+numpy
+PyWavelets
+opencv-python
